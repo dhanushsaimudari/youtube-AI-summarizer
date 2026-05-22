@@ -6,7 +6,7 @@ from google import genai
 from google.genai import errors # <-- Added error handling import
 
 # 🔑 PUT YOUR NEW API KEY HERE
-client = genai.Client(api_key="AIzaSyDf5Dt3pB6-2LeDWCaqSvjATecHl9vjsz4")
+client = genai.Client(api_key="YOUR_API_KEY")
 
 # -------------------------------
 # Extract Video ID
