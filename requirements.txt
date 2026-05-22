@@ -1,0 +1,7 @@
+streamlit
+youtube-transcript-api
+google-genai
+transformers
+accelerate
+sentencepiece
+torch
