@@ -88,20 +88,3 @@ python cli.py
 
 This project is open-source and available under the [MIT License](https://www.google.com/search?q=LICENSE).
 
-```
-
-### Next Steps for GitHub:
-1. Create a file named `README.md` in your project folder and paste the above text into it.
-2. (Optional but recommended) Create a `requirements.txt` file in the same folder with these contents:
-   ```text
-   streamlit
-   youtube-transcript-api
-   google-genai
-   transformers
-   accelerate
-   sentencepiece
-   torch
-
-```
-
-3. Commit and push everything to your repository! Let me know if you need help with the Git commands to actually push the code up.
